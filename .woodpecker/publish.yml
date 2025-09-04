@@ -1,0 +1,12 @@
+when:
+  - event: release
+
+steps:
+  build_and_publish:
+    image: ghcr.io/astral-sh/uv:python3.13-bookworm
+    environment:
+      PUBLISH_TOKEN:
+        from_secret: PUBLISH_TOKEN
+    commands:
+      - uv build --python 3.13
+      - uv publish -t $${PUBLISH_TOKEN}
