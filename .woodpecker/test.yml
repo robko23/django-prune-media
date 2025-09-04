@@ -12,7 +12,8 @@ steps:
     commands:
       - uv run --python ${PYTHON_VERSION} --with Django~=${DJANGO_VERSION}.0 -m pytest --cov-report= --cov-config=pyproject.toml --cov=src/prune_media
       - uv run --python ${PYTHON_VERSION} -m coverage lcov
-      - CI_NAME="woodpecker" CI_BUILD_NUMBER=$CI_PIPELINE_NUMBER CI_BUILD_URL=$CI_PIPELINE_URL CI_BRANCH=$CI_COMMIT_BRANCH uvx --python ${PYTHON_VERSION} --with django-coverage-plugin coveralls
+      - uv pip install coveralls
+      - CI_NAME="woodpecker" CI_BUILD_NUMBER=$CI_PIPELINE_NUMBER CI_BUILD_URL=$CI_PIPELINE_URL CI_BRANCH=$CI_COMMIT_BRANCH uv run --no-sync --python ${PYTHON_VERSION} -m coveralls
 
 matrix:
     PYTHON_VERSION:
