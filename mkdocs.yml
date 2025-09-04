@@ -30,9 +30,6 @@ plugins:
   - mkdocstrings:
       handlers:
         python:
-          setup_commands:
-            - "import django"
-            - "django.setup()"
           options:
             separate_signature: true
             show_signature_annotations: true
