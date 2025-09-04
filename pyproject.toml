@@ -22,9 +22,9 @@ classifiers = [
 ]
 
 [project.urls]
-Repository = "https://github.com/andrlik/django-prune-media"
-Homepage = "https://github.com/andrlik/django-prune-media"
-Documentation = "https://andrlik.github.io/django-prune-media/"
+Repository = "https://codeberg.org/andrlik/django-prune-media"
+Homepage = "https://codeberg.org/andrlik/django-prune-media"
+Documentation = "https://django-prune-media.readthedocs.io/en/latest/"
 
 [build-system]
 requires = ["hatchling"]

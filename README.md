@@ -15,7 +15,7 @@ A Django app that provides management commands for pruning unused media files.
 [![Semantic Versions](https://img.shields.io/badge/%20%20%F0%9F%93%A6%F0%9F%9A%80-semantic--versions-e10079.svg)](https://github.com/andrlik/django-prune-media/releases)
 ![Test results](https://github.com/andrlik/django-prune-media/actions/workflows/ci.yml/badge.svg)
 [![Coverage Status](https://coveralls.io/repos/github/andrlik/django-prune-media/badge.svg?branch=main)](https://coveralls.io/github/andrlik/django-prune-media?branch=main)
-[![Documentation](https://img.shields.io/badge/docs-mkdocs-blue)](https://andrlik.github.io/django-prune-media/)
+[![Documentation](https://app.readthedocs.org/projects/django-prune-media/badge/?version=latest)](https://django-prune-media.readthedocs.io/en/latest/)
 
 ## Installation
 
