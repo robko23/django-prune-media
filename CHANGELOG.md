@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Metadata updates related to migration to Codeberg.
+
 ## 0.1.5
 
 [Compare the full difference](https://github.com/andrlik/django-prune-media/compare/v0.1.4...v0.1.5)
