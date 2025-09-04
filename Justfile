@@ -137,7 +137,7 @@ manage *ARGS: _check
 # Access mkdocs commands
 [group('lifecycle')]
 @docs *ARGS: _check
-    uv run --no-sync mike {{ ARGS }}
+    uv run --no-sync mkdocs {{ ARGS }}
 
 # Build Python package
 [group('lifecycle')]

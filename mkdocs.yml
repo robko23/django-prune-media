@@ -1,5 +1,5 @@
 site_name: Django Prune Media Documentation
-site_url: https://andrlik.github.io/django-prune-media/
+site_url: !ENV READTHEDOCS_CANONICAL_URL
 site_author: Daniel Andrlik
 copyright: Copyright &copy; 2024 Daniel Andrlik
 watch: [mkdocs.yml, README.md, CHANGELOG.md, CODE_OF_CONDUCT.md, SECURITY.md, src/prune_media]
@@ -17,7 +17,7 @@ theme:
     scheme: slate
     primary: indigo
     accent: deep-purple
-repo_url: https://github.com/andrlik/django-prune-media
+repo_url: https://codeberg.org/andrlik/django-prune-media
 plugins:
   - search
   - autorefs
@@ -40,8 +40,6 @@ plugins:
             annotations_path: brief
             docstring_options:
               ignore_init_summary: true
-  - mike:
-      canonical_version: latest
 markdown_extensions:
     - pymdownx.highlight:
         anchor_linenums: true
@@ -50,7 +48,5 @@ markdown_extensions:
     - pymdownx.superfences
     - footnotes
     - admonition
-
-extra:
-  version:
-    provider: mike
+extra_javascript:
+  - javascript/readthedocs.js
