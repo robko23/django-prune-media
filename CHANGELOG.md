@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.7
+
+- Official support for Python 3.14
+
 ## 0.1.6
 
 - Metadata updates related to migration to Codeberg.
