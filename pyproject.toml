@@ -15,6 +15,7 @@ classifiers = [
     "Framework :: Django :: 5.2",
     "License :: OSI Approved :: BSD License",
     "Framework :: Django",
+    "Programming Language :: Python :: 3.14",
     "Programming Language :: Python :: 3.13",
     "Programming Language :: Python :: 3.12",
     "Development Status :: 4 - Beta",
@@ -25,21 +26,8 @@ Repository = "https://codeberg.org/andrlik/django-prune-media"
 Homepage = "https://codeberg.org/andrlik/django-prune-media"
 Documentation = "https://django-prune-media.readthedocs.io/en/latest/"
 
-[build-system]
-requires = ["hatchling"]
-build-backend = "hatchling.build"
-
-[tool.hatch.metadata]
-allow-direct-references = true
-
-[tool.hatch.build.targets.wheel]
-packages = ["src/prune_media"]
-
-[tool.hatch.build.targets.sdist]
-include = ["src/prune_media", "tests"]
-
-[tool.uv]
-dev-dependencies = [
+[dependency-groups]
+dev = [
     "mkdocs>=1.6.1",
     "mkdocs-gen-files>=0.5.0",
     "mkdocs-include-markdown-plugin>=7.0.0",
@@ -58,6 +46,19 @@ dev-dependencies = [
     "bump-my-version>=0.28.0",
     "pillow>=11.0.0",
 ]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.metadata]
+allow-direct-references = true
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/prune_media"]
+
+[tool.hatch.build.targets.sdist]
+include = ["src/prune_media", "tests"]
 
 [tool.black]
 # https://github.com/psf/black
@@ -202,7 +203,7 @@ addopts = [
 ]
 
 [tool.tox]
-env_list = ["3.12", "3.13", "lint", "types"]
+env_list = ["3.12", "3.13", "3.14", "lint", "types"]
 
 [tool.tox.env_run_base]
 description = "Run tests under {base_python}"

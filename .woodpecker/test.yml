@@ -19,6 +19,7 @@ matrix:
     PYTHON_VERSION:
       - 3.12
       - 3.13
+      - 3.14
     DJANGO_VERSION:
       - 5.1
       - 5.2
